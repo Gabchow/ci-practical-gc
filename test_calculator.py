@@ -16,7 +16,7 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(divide(8, 2), 4)
 
     def test_divide_by_zero(self):
-        with self.assertRaisesRegex(ValueError, "Cannot divide by zero");
+        with self.assertRaisesRegex(ValueError, "Cannot divide by zero"):
              divide(8, 0)
 
 if __name__ == "__main__":
