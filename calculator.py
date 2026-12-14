@@ -4,6 +4,7 @@ def add(a, b):
   return a + b
 
 def subtract(a, b):
+  #keep subtraction distinct from addition.
   return a - b
 
 def divide(a, b):
