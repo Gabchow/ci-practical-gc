@@ -1,2 +1,7 @@
 # ci-practical-gc
-A guided CI Practical using Python and GitHub Actions.
+Student Initials: GC
+
+This repository demonstrates automated testing with GitHub Actions.
+
+Starting version: five calculator tests.
+Final required version: seven calculator tests, including multiplication.
